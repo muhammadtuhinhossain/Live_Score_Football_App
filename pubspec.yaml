@@ -40,6 +40,7 @@ dependencies:
   firebase_crashlytics:
   firebase_analytics:
   firebase_messaging:
+  google_mobile_ads: ^8.0.0
 
 dev_dependencies:
   flutter_test:

@@ -45,7 +45,21 @@ class FcmUtils {
           ),
         ),
       );
+    }
+    );
+  }
+  static Future<String?> getFCMToken()async{
+    //TODO: send to the backend while you are loggin in
+   String? fcmToken= await FirebaseMessaging.instance.getToken();
+    return fcmToken;
+  }
+
+  static Future<String?> onRefreshToken()async{
+    FirebaseMessaging.instance.onTokenRefresh.listen((newToken){
+      //TODO: send to backend api(Refresh token)
     });
   }
+
+
 }
 Future<void> handleBackgroundNotification(RemoteMessage message)async{}
